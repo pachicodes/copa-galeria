@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Desafios da Copa | Google AI Community</title>
+  <meta name="description" content="Galeria de fotos e vídeos dos desafios da copa criados pela Google AI Community.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Minimal Header -->
+  <header>
+    <div class="container header-content">
+      <div class="logo-text">Google AI Community</div>
+      <h1>Desafios da Copa</h1>
+    </div>
+  </header>
+
+  <!-- Gallery Grid Container -->
+  <main class="container">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Media items loaded dynamically -->
+    </div>
+  </main>
+
+  <!-- Simple Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Fechar">&times;</button>
+    <button class="lightbox-nav-btn prev" id="lightboxPrevBtn" aria-label="Anterior">&lsaquo;</button>
+    
+    <div class="lightbox-content">
+      <div class="lightbox-media-wrapper" id="lightboxMedia">
+        <!-- Image or Video -->
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption">
+        <!-- Creator Name -->
+      </div>
+    </div>
+    
+    <button class="lightbox-nav-btn next" id="lightboxNextBtn" aria-label="Próximo">&rsaquo;</button>
+  </div>
+
+  <!-- Simple Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Google AI Community. Galeria de Desafios da Copa.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
